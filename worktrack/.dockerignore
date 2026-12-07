@@ -1,0 +1,7 @@
+target/
+.git/
+.idea/
+.vscode/
+worktrack-frontend/
+node_modules/
+*.log
