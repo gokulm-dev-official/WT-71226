@@ -1,0 +1,40 @@
+.recent-tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.recent-tasks-table thead {
+  background-color: #f9fafb;
+}
+
+.recent-tasks-table th {
+  padding: 12px 16px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.recent-tasks-table td {
+  padding: 14px 16px;
+  color: #374151;
+  font-size: 14px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.recent-tasks-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.recent-tasks-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.recent-task-title {
+  font-weight: 600;
+  color: #111827;
+}
